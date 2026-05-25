@@ -1,2 +1,3 @@
 currency rates aggregator 
-free to use 
+
+# free to use 
